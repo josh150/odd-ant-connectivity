@@ -10,7 +10,7 @@ The canonical Challenge, host replay and Comparator logs below were renewed for 
 
 ## Canonical Challenge
 
-The [hosted preflight of 6c19a62](https://github.com/josh150/odd-ant-connectivity/actions/runs/50683986770) failed in Palomar's canonical Challenge compilation because `I55AntModel` was a candidate-local import. The corrected Challenge is self-contained with pinned Mathlib imports. Its declaration prefix is identical to I55Model; the proof development imports those declarations from I55Model via the original module interface. The public statements and solution proof bodies are unchanged.
+The [hosted preflight of 6c19a62](https://github.com/josh150/odd-ant-connectivity/actions/runs/50686127935) failed in Palomar's canonical Challenge compilation because `I55AntModel` was a candidate-local import. The corrected Challenge is self-contained with pinned Mathlib imports. Its declaration prefix is identical to I55Model; the proof development imports those declarations from I55Model via the original module interface. The public statements and solution proof bodies are unchanged.
 
 [Canonical Challenge log](canonical-challenge.log) records, for the same-color revision, the direct dependency-only Lean build to a verifier-style alias, the five expected placeholder warnings, and the source-dependency check. Run `./scripts/check-challenge.sh` after fetching pinned dependencies. The script verifies package revisions, excludes candidate-built modules from `LEAN_PATH`, and checks all Lean-reported source dependencies against the pinned closure and Lean core. The complete Mathlib manifest closure was compared with the pinned Mathlib checkout.
 
