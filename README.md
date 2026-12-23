@@ -1,5 +1,7 @@
 # Finite-window connectivity for mixed odd-length Langton ants
 
+[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-22-000187.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000187)
+
 Josh Miller directed the project and is its responsible maintainer. Claude Opus 5.5 developed the written proof and the Lean formalization. OpenAI Codex reviewed the argument, checked the formal statements and prepared this candidate. Human mathematical review is pending.
 
 For every cyclic word of odd length containing both R and L, any two compatible views through a finite window are connected by a finite chain of projected ant steps, with steps usable in either direction. A view records every phase inside the window and the ant's absolute site and incoming heading. Compatibility means that a full plane board exists satisfying the same prescribed charge equation. Full boards may have infinitely many marked sites.
